@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suriya Khatun | AI Automation Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --primary: #6366f1;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #6366f1;
+            transform: translateY(-2px);
+        }
+
+        .project-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+
+        .skill-bar {
+            height: 8px;
+            background: linear-gradient(to right, #6366f1, #a5b4fc);
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-800 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-indigo-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">SK</div>
+                <span class="text-2xl font-semibold heading-font tracking-tight">Suriya Khatun</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <a href="#contact" 
+               class="px-6 py-3 bg-white text-zinc-900 hover:bg-indigo-600 hover:text-white rounded-2xl font-semibold text-sm transition-all flex items-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                Get in Touch
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="pt-12 md:pt-0">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-3xl text-sm mb-6">
+                    <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+                    AI Automation Specialist
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl font-bold heading-font leading-tight tracking-tighter mb-6">
+                    Automating the future with<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 to-purple-300">Intelligent Systems</span>
+                </h1>
+                
+                <p class="text-xl text-zinc-300 max-w-lg mb-10">
+                    Hi, I'm Suriya Khatun. I design and build intelligent automation solutions that save businesses time, reduce costs, and scale operations using cutting-edge AI.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" 
+                       class="px-8 py-4 bg-white text-zinc-900 rounded-3xl font-semibold flex items-center gap-3 hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        Let's Collaborate
+                    </a>
+                    
+                    <a href="https://wa.me/880XXXXXXXXXX" target="_blank"
+                       class="px-8 py-4 border border-white/50 hover:border-white rounded-3xl font-semibold flex items-center gap-3 transition-all">
+                        <i class="fa-brands fa-whatsapp text-green-400"></i>
+                        WhatsApp
+                    </a>
+                </div>
+                
+                <div class="mt-16 flex items-center gap-8 text-sm">
+                    <div>
+                        <div class="text-4xl font-semibold text-white">50+</div>
+                        <div class="text-zinc-400">Automations Delivered</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-semibold text-white">15+</div>
+                        <div class="text-zinc-400">Happy Clients</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-semibold text-white">98%</div>
+                        <div class="text-zinc-400">Efficiency Gain</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center md:justify-end">
+                <div class="relative">
+                    <img src="/home/workdir/attachments/649C34E1-02BE-4D10-A609-BE16A44C4644_1_201_a.jpeg" 
+                         alt="Suriya Khatun" 
+                         class="w-96 h-96 object-cover rounded-3xl shadow-2xl ring-8 ring-white/10">
+                    <div class="absolute -bottom-4 -right-4 bg-zinc-900 rounded-2xl px-6 py-3 flex items-center gap-3 shadow-xl">
+                        <div class="text-emerald-400">
+                            <i class="fa-solid fa-circle-check text-2xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold">Available for Projects</div>
+                            <div class="text-xs text-zinc-400">Open to new opportunities</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16">
+                <div class="md:col-span-5">
+                    <div class="sticky top-28">
+                        <span class="uppercase tracking-widest text-xs font-medium text-indigo-400">CHAPTER 01</span>
+                        <h2 class="text-5xl heading-font font-semibold tracking-tighter mt-3">About Me</h2>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-7 text-lg leading-relaxed text-zinc-300 space-y-8">
+                    <p>
+                        I'm a passionate AI Automation Specialist with expertise in turning complex business processes into intelligent, self-running systems. 
+                        With a strong background in machine learning, robotic process automation (RPA), and workflow optimization, I help organizations eliminate repetitive tasks and focus on growth.
+                    </p>
+                    <p>
+                        My approach combines deep technical knowledge with a human-centered design philosophy. I believe automation should be invisible, reliable, and transformative.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-8 pt-8 border-t border-zinc-800">
+                        <div>
+                            <div class="font-medium mb-3 text-white">Expertise</div>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>Intelligent Document Processing</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>AI-Powered Chatbots</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>Workflow Automation</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>RPA Solutions</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="font-medium mb-3 text-white">Tools &amp; Platforms</div>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>Python, LangChain, CrewAI</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>Make.com, n8n, Zapier</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>UiPath, Automation Anywhere</li>
+                                <li class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-400"></i>LLM Orchestration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="uppercase text-xs tracking-widest text-indigo-400">CHAPTER 02</span>
+                <h2 class="text-5xl heading-font font-semibold tracking-tighter mt-3">Technical Expertise</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="text-indigo-400 mb-6"><i class="fa-solid fa-brain text-4xl"></i></div>
+                    <h3 class="text-2xl font-semibold mb-4">AI &amp; Machine Learning</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>LangChain / LLM Agents</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[95%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Computer Vision</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[85%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Natural Language Processing</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[90%]"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="text-purple-400 mb-6"><i class="fa-solid fa-robot text-4xl"></i></div>
+                    <h3 class="text-2xl font-semibold mb-4">Automation Platforms</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Make.com / n8n</span>
+                                <span>98%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[98%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>UiPath RPA</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[88%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Custom Python Scripts</span>
+                                <span>94%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[94%]"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <div class="text-cyan-400 mb-6"><i class="fa-solid fa-cloud text-4xl"></i></div>
+                    <h3 class="text-2xl font-semibold mb-4">Integration &amp; DevOps</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>API Development</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[92%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Database Automation</span>
+                                <span>87%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[87%]"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span>Cloud (AWS / Vercel)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="bg-zinc-800 rounded-full h-2"><div class="skill-bar w-[85%]"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="uppercase text-xs tracking-widest text-indigo-400">CHAPTER 03</span>
+                    <h2 class="text-5xl heading-font font-semibold tracking-tighter mt-3">Featured Projects</h2>
+                </div>
+                <a href="#" class="text-sm flex items-center gap-2 hover:text-white group">
+                    View all work 
+                    <span class="group-hover:translate-x-1 transition">→</span>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-zinc-800 rounded-3xl overflow-hidden group">
+                    <div class="h-64 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
+                        <span class="text-6xl opacity-20">📄</span>
+                    </div>
+                    <div class="p-8">
+                        <div class="uppercase text-xs tracking-widest text-emerald-400 mb-2">RPA + AI</div>
+                        <h3 class="text-2xl font-semibold mb-3">Intelligent Invoice Processing</h3>
+                        <p class="text-zinc-400 mb-6">Automated end-to-end invoice extraction, validation, and accounting system using OCR + LLM, reducing processing time by 92%.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">Python</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">LangChain</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">Make.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-zinc-800 rounded-3xl overflow-hidden group">
+                    <div class="h-64 bg-gradient-to-br from-rose-500 to-orange-500 flex items-center justify-center">
+                        <span class="text-6xl opacity-20">🤖</span>
+                    </div>
+                    <div class="p-8">
+                        <div class="uppercase text-xs tracking-widest text-emerald-400 mb-2">Customer Support</div>
+                        <h3 class="text-2xl font-semibold mb-3">AI Customer Service Agent</h3>
+                        <p class="text-zinc-400 mb-6">Multi-language AI chatbot integrated with CRM systems, handling 85% of tier-1 queries autonomously.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">CrewAI</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">WhatsApp API</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">RAG</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-zinc-800 rounded-3xl overflow-hidden group">
+                    <div class="h-64 bg-gradient-to-br from-teal-500 to-cyan-500 flex items-center justify-center">
+                        <span class="text-6xl opacity-20">📊</span>
+                    </div>
+                    <div class="p-8">
+                        <div class="uppercase text-xs tracking-widest text-emerald-400 mb-2">Data Pipeline</div>
+                        <h3 class="text-2xl font-semibold mb-3">Automated Sales Reporting</h3>
+                        <p class="text-zinc-400 mb-6">Real-time dashboard and report generation system that pulls data from multiple platforms and generates insights.</p>
+                        <div class="flex gap-2">
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">Python</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">Airtable</span>
+                            <span class="text-xs px-3 py-1 bg-zinc-700 rounded-full">n8n</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-zinc-950">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <span class="uppercase tracking-widest text-xs font-medium text-indigo-400">CHAPTER 04</span>
+            <h2 class="text-5xl heading-font font-semibold tracking-tighter mt-3 mb-6">Let's Build Something Amazing</h2>
+            <p class="text-xl text-zinc-400 max-w-md mx-auto mb-12">
+                Whether you need a custom AI agent or full workflow automation, I'm ready to help.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <!-- Email -->
+                <a href="mailto:suriya.khatun@example.com" 
+                   class="group flex-1 max-w-sm mx-auto bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-indigo-500 p-8 rounded-3xl transition-all">
+                    <div class="w-16 h-16 mx-auto bg-zinc-800 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-envelope text-3xl text-indigo-400"></i>
+                    </div>
+                    <div class="font-semibold text-xl mb-2">Email Me</div>
+                    <div class="text-zinc-400">suriya.khatun@example.com</div>
+                </a>
+                
+                <!-- WhatsApp -->
+                <a href="https://wa.me/8801234567890" target="_blank"
+                   class="group flex-1 max-w-sm mx-auto bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-green-500 p-8 rounded-3xl transition-all">
+                    <div class="w-16 h-16 mx-auto bg-zinc-800 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fa-brands fa-whatsapp text-3xl text-green-400"></i>
+                    </div>
+                    <div class="font-semibold text-xl mb-2">Message on WhatsApp</div>
+                    <div class="text-zinc-400">+880 123-456-7890</div>
+                </a>
+            </div>
+            
+            <p class="text-sm text-zinc-500 mt-16">
+                Dhaka, Bangladesh • Available for remote and on-site projects worldwide
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-zinc-900">
+        <div class="max-w-7xl mx-auto px-6 text-center text-zinc-500 text-sm">
+            © 2026 Suriya Khatun. Crafted with intelligence.
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included via CDN
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
